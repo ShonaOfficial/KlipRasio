@@ -1,0 +1,6 @@
+{
+  "name": "KlipRasio — Auto YouTube & Reels Clipper",
+  "description": "Web app clipper otomatis dari video YouTube atau file lokal menjadi klip pendek vertikal 9:16 untuk TikTok dan Instagram Reels dengan deteksi momen AI dan ekspor MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
